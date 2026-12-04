@@ -162,7 +162,7 @@ src/main/java/com/dpi
 ### Clone Repository
 
 ```bash
-git clone https://github.com/Bhuwangithub/deep-packet-inspection-engine.git
+git clone <repository-url>
 ```
 
 ### Navigate to Project
@@ -205,14 +205,6 @@ mvn exec:java
 * Web-Based Monitoring Dashboard
 * Distributed Packet Processing
 * Machine Learning Based Traffic Classification
-
----
-
-## Author
-
-**Bhuwan Giripunje**
-
-Engineering Student focused on Java, Networking, Multithreading, and System Design.
 
 ---
 
